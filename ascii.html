@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>glowing lilies — ASCII video</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #050308; color: #f3e6ee;
+    font: 15px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  .wrap { min-height: 100%; display: flex; flex-direction: column; align-items: center;
+    gap: 14px; padding: 18px 14px 28px; }
+  h1 { font-size: 17px; font-weight: 600; letter-spacing: .02em; margin: 0; }
+  p { margin: 0; color: #b9a7b8; text-align: center; max-width: 46ch; }
+  .stage { width: min(92vw, 46vh); max-width: 460px; }
+  video { width: 100%; height: auto; display: block; border-radius: 18px;
+    background: #000; box-shadow: 0 0 0 1px #2a1c2c, 0 10px 60px rgba(255, 90, 160, .18); }
+  .row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+  a.btn { color: #ffd8ea; text-decoration: none; border: 1px solid #5a2c4a;
+    background: #1a0d18; padding: 9px 14px; border-radius: 999px; font-size: 13.5px; }
+  a.btn:active { transform: scale(.97); }
+  code { color: #ffbfe0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>glowing lilies</h1>
+  <p>ASCII art drawn entirely with code — two glass-pink lilies and a bud blooming through smoke, stems lighting up bottom → top.</p>
+  <div class="stage">
+    <video id="v" src="/glowing_lilies.mp4" poster="/poster.png"
+           autoplay muted loop playsinline controls preload="metadata"></video>
+  </div>
+  <div class="row">
+    <a class="btn" href="/glowing_lilies.mp4" download>Download mp4</a>
+    <a class="btn" href="/glowing_lilies.py">View source</a>
+    <a class="btn" href="/">Live version →</a>
+  </div>
+  <p style="font-size:12.5px;color:#8b7a8b">1080 × 1920 · 24 fps · 18 s loop · <code>glowing_lilies.mp4</code></p>
+</div>
+<script>
+  // tap to toggle sound/play state; most phones block autoplay with sound
+  const v = document.getElementById('v');
+  v.play().catch(() => {});
+</script>
+</body>
+</html>
