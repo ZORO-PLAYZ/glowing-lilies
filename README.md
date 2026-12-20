@@ -4,7 +4,9 @@ Glass-pink lilies drawn entirely with code — as a real-time canvas animation, 
 
 ## Live version
 
-Open `index.html` (or the deployed site): a single self-contained canvas animation. Three stems grow from the bottom, a light pulse runs up each one, and the buds open into smooth glowing lilies in drifting violet smoke.
+**Demo: https://glowing-lilies-mu.vercel.app** (ASCII video page: [/ascii.html](https://glowing-lilies-mu.vercel.app/ascii.html))
+
+Open `index.html`: a single self-contained canvas animation. Three stems grow from the bottom, a light pulse runs up each one, and the buds open into smooth glowing lilies in drifting violet smoke.
 
 ## ASCII version
 
